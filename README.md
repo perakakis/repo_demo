@@ -1,5 +1,7 @@
 # Demostración de un flujo de trabajo reproducible
 
+Hola que tal?
+
 Este repositorio acompaña al curso de ciencia abierta de la Universidad de La
 Rioja (2026). Reproduce, con datos y código abiertos, un resultado del artículo:
 
